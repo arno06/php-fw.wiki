@@ -9,7 +9,7 @@ CREATE TABLE `main_uploads` (
 CREATE TABLE `main_users` (
   `id_user` int(11) NOT NULL,
   `login_user` varchar(255) NOT NULL,
-  `password_user` varchar(32) NOT NULL,
+  `password_user` varchar(255) NOT NULL,
   `permissions_user` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
